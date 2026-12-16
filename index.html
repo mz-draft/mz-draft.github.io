@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>mozhulabs (mz-draft) — Open-Source AI Tools &amp; Agentic Consoles</title>
+  <meta name="description" content="mozhulabs builds open-source AI developer tools, multi-CLI orchestration consoles, and bilingual agentic engineering skills." />
+  <link rel="canonical" href="https://mz-draft.github.io/" />
+  <style>
+    :root {
+      --bg: #07090f;
+      --card: rgba(255, 255, 255, 0.045);
+      --card-hover: rgba(255, 255, 255, 0.075);
+      --border: rgba(255, 255, 255, 0.11);
+      --ink-1: #f3f6fc;
+      --ink-2: #9ba7be;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "PingFang SC", sans-serif;
+      background:
+        radial-gradient(900px 460px at 15% -10%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(760px 420px at 85% 5%, rgba(52, 211, 153, 0.10), transparent 60%),
+        var(--bg);
+      color: var(--ink-1);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 64px; }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 12px 18px; border-radius: 16px;
+      background: var(--card); border: 1px solid var(--border);
+      backdrop-filter: blur(18px); margin-bottom: 52px;
+    }
+    .brand { font-weight: 700; font-size: 16px; letter-spacing: -0.02em; display: flex; align-items: center; gap: 10px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 0 12px var(--accent); }
+    .nav-right { display: flex; align-items: center; gap: 12px; }
+    a { color: inherit; text-decoration: none; }
+    .btn-sm {
+      padding: 6px 12px; border-radius: 10px; font-size: 12.5px; font-weight: 500;
+      border: 1px solid var(--border); background: rgba(255, 255, 255, 0.05); color: var(--ink-1);
+      cursor: pointer; transition: 0.2s ease;
+    }
+    .btn-sm:hover { background: rgba(255, 255, 255, 0.11); }
+    .hero { margin-bottom: 44px; }
+    .eyebrow {
+      display: inline-block; font-size: 12px; color: var(--accent);
+      background: rgba(56, 189, 248, 0.10); border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(30px, 5vw, 46px); font-weight: 750; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 14px; }
+    .lead { font-size: 16px; color: var(--ink-2); max-width: 64ch; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 28px; }
+    .card {
+      padding: 24px; border-radius: 18px;
+      background: var(--card); border: 1px solid var(--border);
+      backdrop-filter: blur(18px); display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); background: var(--card-hover); border-color: rgba(255, 255, 255, 0.22); }
+    .card h2 { font-size: 18px; font-weight: 650; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--ink-2); margin-bottom: 18px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .tag { font-size: 11.5px; padding: 3px 8px; border-radius: 6px; background: rgba(255, 255, 255, 0.06); color: var(--ink-2); border: 1px solid rgba(255, 255, 255, 0.08); }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-primary {
+      padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 600;
+      background: linear-gradient(135deg, #38bdf8, #34d399); color: #051018;
+    }
+    .btn-ghost {
+      padding: 8px 14px; border-radius: 10px; font-size: 13px; font-weight: 500;
+      border: 1px solid var(--border); background: rgba(255, 255, 255, 0.04); color: var(--ink-1);
+    }
+    footer { margin-top: 56px; font-size: 12.5px; color: var(--ink-2); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-top: 1px solid var(--border); padding-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <div class="brand"><span class="dot"></span><span>mozhulabs</span><span style="color:var(--ink-2);font-weight:400;font-size:13px;">/ mz-draft</span></div>
+      <div class="nav-right">
+        <a class="btn-sm" href="https://github.com/mz-draft" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="langBtn" class="btn-sm" type="button">中文</button>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="eyebrow" data-i18n="eyebrow">Open-Source AI Tools &amp; Agentic Workflows</span>
+      <h1 data-i18n="title">Build lighter, faster AI engineering workflows.</h1>
+      <p class="lead" data-i18n="lead">mozhulabs (mz-draft) builds practical open-source tools for multi-CLI AI orchestration, third-party API relay management, and reliable agentic coding workflows.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div>
+          <h2>OpenCode+ (OpenCode Universal)</h2>
+          <p data-i18n="p1.desc">Universal multi-CLI &amp; third-party API relay console for Antigravity and standalone browsers (--web). Supports OpenCode, Claude Code, Codex CLI, multi-profile switching, live model detection, batching, and cross-desktop MCP sync.</p>
+          <div class="tags">
+            <span class="tag">OpenCode · Claude · Codex</span>
+            <span class="tag">Third-Party API</span>
+            <span class="tag">--web Console</span>
+            <span class="tag">Cross-Desktop MCP</span>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn-primary" href="https://mz-draft.github.io/opencode-for-antigravity/" data-i18n="p1.site">Project Website</a>
+          <a class="btn-ghost" href="https://github.com/mz-draft/opencode-for-antigravity" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Poteto Agentic Playbook</h2>
+          <p data-i18n="p2.desc">Open-source bilingual (EN/ZH) Agent Skill for workflow automation, ambiguous requirement clarification, AI agent/bot architecture design, and high-trust coding &amp; refactoring.</p>
+          <div class="tags">
+            <span class="tag">Bilingual EN/ZH</span>
+            <span class="tag">Agent Skill</span>
+            <span class="tag">Workflow Automation</span>
+            <span class="tag">High-Trust Engineering</span>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn-primary" href="https://github.com/mz-draft/poteto-agentic-playbook" target="_blank" rel="noopener noreferrer" data-i18n="p2.repo">View Repository</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>© 2026 mozhulabs (mz-draft) · MIT License</span>
+      <a href="https://github.com/mz-draft" target="_blank" rel="noopener noreferrer">github.com/mz-draft</a>
+    </footer>
+  </div>
+
+  <script>
+    const dict = {
+      en: {
+        toggle: '中文',
+        eyebrow: 'Open-Source AI Tools & Agentic Workflows',
+        title: 'Build lighter, faster AI engineering workflows.',
+        lead: 'mozhulabs (mz-draft) builds practical open-source tools for multi-CLI AI orchestration, third-party API relay management, and reliable agentic coding workflows.',
+        'p1.desc': 'Universal multi-CLI & third-party API relay console for Antigravity and standalone browsers (--web). Supports OpenCode, Claude Code, Codex CLI, multi-profile switching, live model detection, batching, and cross-desktop MCP sync.',
+        'p1.site': 'Project Website',
+        'p2.desc': 'Open-source bilingual (EN/ZH) Agent Skill for workflow automation, ambiguous requirement clarification, AI agent/bot architecture design, and high-trust coding & refactoring.',
+        'p2.repo': 'View Repository',
+      },
+      zh: {
+        toggle: 'EN',
+        eyebrow: '开源 AI 工具与 Agent 工作流实验室',
+        title: '打造更轻量、高效的多引擎 AI 工程工作流。',
+        lead: 'mozhulabs（mz-draft）专注于多 CLI 协同调度、第三方 API 中转站统一控制台，以及高可靠性的中英文 Agent 工程规范。',
+        'p1.desc': '面向 Antigravity 与独立浏览器（--web）的通用多引擎控制台。同时支持 OpenCode、Claude Code、Codex CLI 与纯 API 直连，内置多方案切换、模型自动探测、并发批处理与跨桌面端 MCP 同步。',
+        'p1.site': '访问项目官网',
+        'p2.desc': '开源中英文双语 Agent Skill：涵盖工作流自动化、模糊需求澄清、AI Agent/Bot 架构设计，以及高可靠性的 AI 编程与重构规范。',
+        'p2.repo': '查看仓库',
+      },
+    };
+    let lang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+    function apply() {
+      const d = dict[lang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const k = el.getAttribute('data-i18n');
+        if (d[k]) el.textContent = d[k];
+      });
+      document.getElementById('langBtn').textContent = d.toggle;
+    }
+    document.getElementById('langBtn').addEventListener('click', () => {
+      lang = lang === 'zh' ? 'en' : 'zh';
+      apply();
+    });
+    apply();
+  </script>
+</body>
+</html>
